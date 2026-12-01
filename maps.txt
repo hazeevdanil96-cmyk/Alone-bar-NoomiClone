@@ -12,3 +12,10 @@ code: SC5YC27
 Desc: Тот самый Flat где можно делать сальто основан на старой.
 </flat>
 
+<alonebarc>
+Icon: PH.png
+Name: Alone Bar Classic
+code: SC5YC28
+Desc: Тот же самый одиночный турник но без локаций только пол стены и турник ну и ещё 2 спавна
+</alonebarc>
+
