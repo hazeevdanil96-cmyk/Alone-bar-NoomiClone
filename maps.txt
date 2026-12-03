@@ -5,6 +5,13 @@ code: SC5YC25
 Desc: Чистая арена для отработки раскачек, перехватов и приземлений. На карте только пол, стены и одиночная перекладина.
 </alonebar>
 
+<scrapped>
+Icon: PH.png
+Name: Scrapped Classic
+code: SC5YC26
+Desc: Just Classic from Noomiclone 1.0
+</scrapped>
+
 <flat>
 Icon: PH.png
 Name: flat (old)
